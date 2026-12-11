@@ -1,0 +1,18 @@
+{
+  "name": "Giliran Hidup — Simulasi Hidup Sandbox Indonesia",
+  "short_name": "Giliran Hidup",
+  "description": "Game simulasi hidup sandbox Indonesia dari lahir sampai lintas generasi.",
+  "lang": "id",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#B91C1C",
+  "theme_color": "#B91C1C",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
